@@ -3,7 +3,7 @@ import { FaFacebookF } from "react-icons/fa";
 import text from '@/config/text.json';
 import "./SocialIcons.css";
 
-const SocialIcons = (params) => {
+const SocialIcons = () => {
   return (
     <div className="stick_follow_icon">
       <ul>

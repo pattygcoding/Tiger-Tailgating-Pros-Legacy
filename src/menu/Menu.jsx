@@ -1,7 +1,10 @@
+"use client";
+
 import React, { useState } from "react";
 
 import { VscGrabber, VscClose } from "react-icons/vsc";
-import { Link } from "react-router-dom";
+import Link from "next/link";
+
 import { DarkLightMode } from "@/components/dark-light-mode";
 import t from '@/config/text.json';
 import "./Menu.css";
@@ -18,7 +21,7 @@ const Menu = () => {
     <>
       <header className="fixed-top site__header">
         <div className="d-flex align-items-center justify-content-between ">
-          <Link className="navbar-brand nav_ac" to="/">
+          <Link className="navbar-brand nav_ac" href="/">
             {t.meta.logo}
           </Link>
           <div className="d-flex align-items-center">
@@ -35,19 +38,19 @@ const Menu = () => {
               <div className="menu__container p-3">
                 <ul className="the_menu">
                   <li className="menu_item ">
-                    <Link onClick={handleToggle} to="/" className="my-3">{t.menu.home}</Link>
+                    <Link onClick={handleToggle} href="/" className="my-3">{t.menu.home}</Link>
                   </li>
                   <li className="menu_item">
-                    <Link onClick={handleToggle} to="/tailgate-packages" className="my-3">{t.menu.tailgate_packages}</Link>
+                    <Link onClick={handleToggle} href="/tailgate-packages" className="my-3">{t.menu.tailgate_packages}</Link>
                   </li>
                   <li className="menu_item">
-                    <Link onClick={handleToggle} to="/away-packages" className="my-3">{t.menu.away_packages}</Link>
+                    <Link onClick={handleToggle} href="/away-packages" className="my-3">{t.menu.away_packages}</Link>
                   </li>
                   <li className="menu_item">
-                    <Link onClick={handleToggle} to="/gallery" className="my-3">{t.menu.gallery}</Link>
+                    <Link onClick={handleToggle} href="/gallery" className="my-3">{t.menu.gallery}</Link>
                   </li>
                   <li className="menu_item">
-                    <Link onClick={handleToggle} to="/about" className="my-3">{t.menu.about_us}</Link>
+                    <Link onClick={handleToggle} href="/about" className="my-3">{t.menu.about_us}</Link>
                   </li>
                   <li className="menu_item">
                     <a onClick={handleToggle} href={t.links.facebook} target="_blank" rel="noopener noreferrer" className="my-3">
